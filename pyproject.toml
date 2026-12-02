@@ -1,0 +1,72 @@
+[project]
+name = "imagine_your_future_ai"
+version = "0.1.0"
+description = "Analysis of quantitative data on cross-cultural expectations of psychological need satisfaction in human-AI cooperation"
+authors = [
+  { name = "Patricia Wollstadt", email = "patricia.wollstadt@honda-ri.de" },
+]
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "pingouin>=0.7.0",
+    "rpy2>=3.6.9",
+    "seaborn>=0.13.2",
+]
+packages = [{ include = "imagine_your_future_ai", from = "src" }]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "pytest-cov==7.1.0",
+  "pytest-mock==3.17.0",
+  "ruff==0.17.5",
+  "mypy==2.4.1",
+  "pre-commit==4.6.2",
+  "types-pyyaml",
+  "pandas-stubs>=3.1.0.261029",
+  "types-seaborn>=0.13.2.20261115",
+]
+
+[tool.ruff]
+lint.select = ["ALL"]
+lint.ignore = [
+  "PLC0414", # useless import alias
+  "D203",
+  "D213",
+  "T201",  # print statements
+  "FBT001",  # Boolean argument in function call
+  "FBT002",  # Boolean argument in function call
+  "FBT003",  # Boolean argument in function call
+  "D10",
+  # deactivate because of formatter incompatibilities
+  "COM812",
+  "ISC001",
+]
+format.docstring-code-format = true
+target-version = "py311"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = [
+  "S101",    # assert
+  "E501",    # line-to-long
+  "PLR0913", # too-many-arguments
+]
+
+[tool.ruff.lint.isort]
+required-imports = ["from __future__ import annotations"]
+
+[tool.mypy]
+python_version = "3.11"
+files = "src"
+
+[[tool.mypy.overrides]]
+module = ["rpy2", "rpy2.*", "_cffi_backend"]
+ignore_missing_imports = true

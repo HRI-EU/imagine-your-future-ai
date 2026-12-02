@@ -1,0 +1,7 @@
+
+paths:
+  data: "..\\data\\intercultural_study_en.csv"
+  output: ..\\reports
+  log: ..\\log
+  log_file: output_chb
+  columns_file: ..\\data\\columns_explanation_union.csv

@@ -1,0 +1,50 @@
+item & inverted & type & label_left & label_right & explanation
+Picture & 0 & 6 & & & HOMAIDEPic. If you think about HOMAIDE08 in the story you created, which embodiment is closest to how you would imagine HOMAIDE08 to look like?
+Tool & 0 & 7 & Tool & Teammate & HOMAIDESoPerc[Tool]. Considering the story you created, where would you situate HOMAIDE08 on the following dimensions? [Tool | Teammate]
+AIGender & 0 & 7 & Male & Female & HOMAIDESoPerc[Gender]. Considering the story you created, where would you situate HOMAIDE08 on the following dimensions? [Male | Female]
+SDT01 & 1 & 7 & Helpless & Empowered & HOMAIDESDTAdj[SDT01]. Interacting with HOMAIDE08 made me feel  [Empowered | Helpless]
+SDT02 & 1 & 7 & Insecure & Confident & HOMAIDESDTAdj[SDT02]. Interacting with HOMAIDE08 made me feel  [Confident | Insecure]
+SDT03 & 1 & 7 & Restricted & Autonomous & HOMAIDESDTAdj[SDT03]. Interacting with HOMAIDE08 made me feel  [Autonomous | Restricted]
+SDT04 & 1 & 7 & Externally controlled & Self-governed & HOMAIDESDTAdj[SDT04]. Interacting with HOMAIDE08 made me feel  [Self-governed | Externally controlled]
+SDT05 & 1 & 7 & Disinterested & Interested & HOMAIDESDTAdj[SDT05]. Interacting with HOMAIDE08 made me feel  [Interested | Disinterested]
+SDT06 & 1 & 7 & Incompetent & Competent & HOMAIDESDTAdj[SDT06]. Interacting with HOMAIDE08 made me feel  [Competent | Incompetent]
+SDT07 & 1 & 7 & Unfree & Free & HOMAIDESDTAdj[SDT07]. Interacting with HOMAIDE08 made me feel  [Free | Unfree]
+SDT08 & 1 & 7 & Unsuccessful & Successful & HOMAIDESDTAdj[SDT08]. Interacting with HOMAIDE08 made me feel  [Successful | Unsuccessful]
+SDT09 & 1 & 7 & Out of control & In control & HOMAIDESDTAdj[SDT09]. Interacting with HOMAIDE08 made me feel  [In control | Out of control]
+SDT10 & 1 & 7 & Ashamed & Proud &  HOMAIDESDTAdj[SDT10]. Interacting with HOMAIDE08 made me feel  [Proud | Ashamed]
+SDT11 & 1 & 7 & Ineffective & Effective &  HOMAIDESDTAdj[SDT11]. Interacting with HOMAIDE08 made me feel  [Effective | Ineffective]
+SDT12 & 1 & 7 & Misaligned & Aligned & HOMAIDESDTAdj[SDT12]. Interacting with HOMAIDE08 made me feel  [Aligned with my personal values | Misaligned with my personal values ]
+SDT13 & 1 & 7 & Isolated & Belonging & HOMAIDERelated[REL01]. Interacting with HOMAIDE08 made me feel  [Belonging to other people | Isolated from other people]
+SDT14 & 1 & 7 & Disconnected & Connected & HOMAIDERelated[REL02]. Interacting with HOMAIDE08 made me feel  [Connected to other people | Disconnected from other people]
+SDT15 & 1 & 7 & Emotionally distant & Emotionally close & HOMAIDERelated[REL03]. Interacting with HOMAIDE08 made me feel  [Emotionally close to other people | Emotionally distant from other people]
+SDT16 & 1 & 7 & Ignored & Cared for & HOMAIDERelated[REL04]. Interacting with HOMAIDE08 made me feel  [Cared for by other people | Ignored by other people ]
+SDT17 & 1 & 7 & Disliked & Liked & HOMAIDERelated[REL05]. Interacting with HOMAIDE08 made me feel  [Liked by the AI | Disliked by the AI]
+SDT18 & 1 & 7 & Misunderstood & Understood & HOMAIDERelated[REL06]. Interacting with HOMAIDE08 made me feel  [Understood by the AI | Misunderstood by the AI ]
+SDT19 & 1 & 7 & Detached & Attached & HOMAIDERelated[REL07]. Interacting with HOMAIDE08 made me feel  [Attached to the AI | Detached from the AI ]
+SDT20 & 1 & 7 & Indifferent & Affectionate & HOMAIDERelated[REL08]. Interacting with HOMAIDE08 made me feel  [Affectionate towards the AI | Indifferent towards the AI ]
+TP01 & 0 & 6 & [The AI and I were a team.] & & HOMTeamingPerc[TP01]. Please indicate the degree to which you agree/disagree with the following statements. [HOMAIDE08 and I were a team.]
+TP02 & 0 & 6 & [The AI and I worked together towards a goal.] & & HOMTeamingPerc[TP02]. Please indicate the degree to which you agree/disagree with the following statements. [HOMAIDE08 and I worked together towards a goal.]
+TP03 & 0 & 6 & [The AI and I supported each other.] & & HOMTeamingPerc[TP03]. Please indicate the degree to which you agree/disagree with the following statements. [HOMAIDE08 and I supported each other.]
+TP04 & 0 & 6 & [I contributed to achieving the common goal.] & & HOMTeamingPerc[TP04]. Please indicate the degree to which you agree/disagree with the following statements. [I contributed to achieving the common goal.]
+TP05 & 0 & 6 & [I put aside my own goals in favor of the AI.] & & HOMTeamingPerc[TP05]. Please indicate the degree to which you agree/disagree with the following statements. [I put aside my own goals in favor of HOMAIDE08.]
+TP06 & 0 & 6 & [I supported the AI.] & & HOMTeamingPerc[TP06]. Please indicate the degree to which you agree/disagree with the following statements. [I supported HOMAIDE08.]
+TP07 & 0 & 6 & [The AI contributed to achieving the common goal.] & & HOMTeamingPerc[TP07]. Please indicate the degree to which you agree/disagree with the following statements. [HOMAIDE08 contributed to achieving the common goal.]
+TP08 & 0 & 6 & [The AI put aside its goals in favor of me.] & & HOMTeamingPerc[TP08]. Please indicate the degree to which you agree/disagree with the following statements. [HOMAIDE08 put aside its goals in favor of me.]
+TP09 & 0 & 6 & [The AI supported me.] & & HOMTeamingPerc[TP09]. Please indicate the degree to which you agree/disagree with the following statements. [HOMAIDE08 supported me.]
+ATI01 & 0 & 6 & I like to occupy myself in greater detail with technical systems. & & ATI[ATI01]. Please indicate the degree to which you agree/disagree with the following statements. [I like to occupy myself in greater detail with technical systems. ]
+ATI02 & 0 & 6 & I like testing the functions of new technical systems. & & ATI[ATI02]. Please indicate the degree to which you agree/disagree with the following statements. [I like testing the functions of new technical systems. ]
+ATI03 & 1 & 6 & I predominantly deal with technical systems because I have to. [inv] & & ATI[ATI03]. Please indicate the degree to which you agree/disagree with the following statements. [I predominantly deal with technical systems because I have to. ]
+ATI04 & 0 & 6 & When I have a new technical system in front of me, I try it out intensively. & & ATI[ATI04]. Please indicate the degree to which you agree/disagree with the following statements. [When I have a new technical system in front of me, I try it out intensively. ]
+ATI05 & 0 & 6 & I enjoy spending time becoming acquainted with a new technical system. & & ATI[ATI05]. Please indicate the degree to which you agree/disagree with the following statements. [I enjoy spending time becoming acquainted with a new technical system. ]
+ATI06 & 1 & 6 & It is enough for me that a technical system works; I dont care how or why. [inv] & & ATI[ATI06]. Please indicate the degree to which you agree/disagree with the following statements. [It is enough for me that a technical system works; I dont care how or why. ]
+ATI07 & 0 & 6 & I try to understand how a technical system exactly works. & & ATI[ATI07]. Please indicate the degree to which you agree/disagree with the following statements. [I try to understand how a technical system exactly works. ]
+ATI08 & 1 & 6 & It is enough for me to know the basic functions of a technical system. [inv] & & ATI[ATI08]. Please indicate the degree to which you agree/disagree with the following statements. [It is enough for me to know the basic functions of a technical system. ]
+ATI09 & 0 & 6 & I try to make full use of the capabilities of a technical system. & & ATI[ATI09]. Please indicate the degree to which you agree/disagree with the following statements. [I try to make full use of the capabilities of a technical system. ]
+AIExp1 & 0 & 6 & Experience with AI systems that are not embodied & & AIExp[AIExp1]. Please indicate the degree to which you agree/disagree with the following statements. [I am generally experienced in using or collaborating with AI systems that are not embodied (e.g., chatbots based on Large Language Models such as ChatGP
+AIExp2 & 0 & 6 & Experience with AI systems that are embodied & & AIExp[AIExp2]. Please indicate the degree to which you agree/disagree with the following statements. [I am generally experienced in using or collaborating with robots. ]
+Gender & 0 & 4 & & & Gender. What is your gender? Coding 1 = male, 2 = female, 3 = other, 4 = NaN
+Age & 0 & num & & & Age. How old are you?
+Nationality & 0 & 2 & & & Nationality. What is your nationality?
+Residence & 0 & 2 & & & Residence. What is your country of residence?
+Lived & 0 & 2 & & & Lived. Where have you lived most of your life?
+ResponseTime_Total & 0 & datetime & & & interviewtime. Total time
